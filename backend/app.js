@@ -36,7 +36,9 @@ app.use('/api/user', UserRoutes)
 app.use('/api/hotel', HotelRoutes)
 app.use('/api/room', RoomRoutes)
 
-
+app.get("/", (req, res) => {
+  res.send("Server is running 🚀");
+});
 //server code
 const PORT = process.env.PORT || 4000;
 app.listen(PORT, ()=>{
